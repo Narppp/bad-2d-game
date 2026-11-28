@@ -1,0 +1,8 @@
+
+Plans for 1st version of 2d rogue like game
+
+- 2d grid for the characters to move
+- Controller at the middle slightly bottom part
+- Levels/Stages (up to 10?)
+- Reward System for beating stuff (with rarity)
+- Menu Screen
